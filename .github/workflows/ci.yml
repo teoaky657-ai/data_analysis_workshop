@@ -1,0 +1,8 @@
+name: TeamUp Smoke Workflow
+on:
+  workflow_dispatch:
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "teamup smoke dispatched"
